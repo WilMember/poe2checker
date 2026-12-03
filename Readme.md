@@ -30,7 +30,7 @@ The script performs the following operations:
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/WilMember/poe2checker.git
    cd poe2checker
    ```
 
