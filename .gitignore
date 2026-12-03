@@ -1,0 +1,7 @@
+.github
+.venv
+*.old
+*.exe
+build/
+dist/
+poe2checker.spec
